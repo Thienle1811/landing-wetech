@@ -1,0 +1,14 @@
+# Môi trường ảo
+venv/
+*.env
+.env
+
+# Django
+db.sqlite3
+__pycache__/
+*.pyc
+/static/
+/media/
+
+# VS Code
+.vscode/

@@ -1,0 +1,231 @@
+/* landing/static/landing/css/style.css */
+:root {
+  --primary-color: #f39c12; /* Màu cam */
+  --dark-color: #2c3e50; /* Màu xám đậm/đen */
+  --light-color: #f8f9fa; /* Màu nền sáng */
+  --white-color: #ffffff;
+  --text-color: #34495e;
+  --text-light: #ecf0f1;
+  --nav-height: 70px;
+}
+
+/* --- Reset & Base --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--nav-height); /* Giúp anchor link không bị che */
+}
+
+body {
+  font-family: "Be Vietnam Pro", sans-serif;
+  line-height: 1.7;
+  color: var(--text-color);
+  background: var(--white-color);
+}
+
+a {
+  text-decoration: none;
+  color: var(--primary-color);
+}
+
+p {
+  margin-bottom: 1.2rem;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+  margin-bottom: 1rem;
+  color: var(--dark-color);
+}
+
+h1 {
+  font-size: 2.8rem;
+}
+h2 {
+  font-size: 2.2rem;
+}
+h3 {
+  font-size: 1.5rem;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.content-section {
+  padding: 6rem 0;
+}
+.bg-light {
+  background: var(--light-color);
+}
+.bg-dark {
+  background: var(--dark-color);
+  color: var(--text-light);
+}
+.bg-dark h2,
+.bg-dark p {
+  color: var(--text-light);
+}
+
+/* --- 1. Navbar --- */
+.navbar {
+  height: var(--nav-height);
+  background: var(--white-color);
+  border-bottom: 1px solid #eee;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+}
+
+.navbar .container {
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar .logo img {
+  height: 40px; /* Chỉnh chiều cao logo */
+  width: auto;
+}
+
+.navbar .nav-links {
+  display: flex;
+  list-style: none;
+}
+
+.navbar .nav-links li {
+  margin-left: 1.5rem;
+}
+
+.navbar .nav-links a {
+  color: var(--text-color);
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+
+.navbar .nav-links a:hover {
+  color: var(--primary-color);
+}
+
+/* --- 2. Hero Section --- */
+.hero-section {
+  background: var(--dark-color);
+  color: var(--white-color);
+  height: 70vh;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-top: var(--nav-height); /* Đẩy nội dung xuống sau navbar */
+}
+
+.hero-section h1 {
+  color: var(--white-color);
+  max-width: 800px;
+}
+
+/* --- 3. About Section --- */
+#about .container {
+  max-width: 900px;
+  text-align: center;
+}
+
+/* --- 4. Services Section --- */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.service-card {
+  background: var(--white-color);
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.service-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.service-card h3,
+.service-card p {
+  padding: 0 1.5rem;
+}
+.service-card h3 {
+  padding-top: 1.5rem;
+}
+.service-card p {
+  padding-bottom: 1.5rem;
+}
+
+/* --- 5. Partners Section --- */
+.partners-grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+.partner-logo img {
+  height: 60px;
+  filter: grayscale(100%);
+  opacity: 0.7;
+  transition: all 0.3s ease;
+}
+
+.partner-logo img:hover {
+  filter: grayscale(0%);
+  opacity: 1;
+}
+
+/* --- 6. Contact Section --- */
+.contact-details {
+  max-width: 700px;
+  margin: 1rem auto 0 auto;
+  background: rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+  border-radius: 8px;
+}
+.contact-details p {
+  margin-bottom: 0.8rem;
+  font-size: 1.1rem;
+}
+
+/* --- 7. Footer --- */
+.footer {
+  padding: 2rem 0;
+  text-align: center;
+  background: #222;
+  color: #aaa;
+}
